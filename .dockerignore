@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements.lock
+!app/
+!app/**
+!scripts/
+!scripts/**
+!demo_data/
+!demo_data/**
+**/__pycache__/
+**/*.pyc

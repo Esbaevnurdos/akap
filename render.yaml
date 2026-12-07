@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: grand-mobile-support-copilot
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: APP_PUBLIC
+        value: "true"
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SUPPORT_DATA_DIR
+        value: /app/demo_data
+      - key: SUPPORT_DB_PATH
+        value: /tmp/copilot.sqlite3
+      - key: SUPPORT_AI
+        value: auto
+      - key: SUPPORT_AI_BACKEND
+        value: gemini
+      - key: SUPPORT_EXTERNAL_SCOPE
+        value: synthetic
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: GEMINI_API_KEY
+        value: ""
